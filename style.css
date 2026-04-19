@@ -1,0 +1,35 @@
+h1{
+    text-align: center;
+    color: whitesmoke;
+    font-size: 70px;
+}
+#num1 ,#num2 {
+    font-size: 20px;    
+    /* text-align: center; */
+}
+#add ,#subtract, #multiply ,#divide{
+    font-size: 18px;
+  
+}
+.container{
+    text-align: center;
+    
+}
+body{
+   /* V8aWbtEajpPqdBMXnjCRCJo0ix4lKi2Dcq7WVJsm2N8A8cazWSE3N2yxSzt3gBtvxuAJF15o6fehcOObJaKSJJSYZTEjsyqZUQum4qy8e0jk1zrz1CoZoIlXBQseTisTtLELUjlyp/rcGhZ50CLExmlkSJPzOyot/ViAP8TrQyenzKtQYsoiR6bMfftZd21mIoIBZBAU2ADe7yKc3Cjw2hmjnWaRJVbYDEQNh3C+3K/wAivjXOd1jH7TrAMkNIu3bLIrJEpZXYIALPK0Dx9fOqDuo+g5YYHkeVO4EDrGP5lUXMCfh0sGvkX+mp6Q6JjTIkkqs26Qw7Q384HcDeRwUUx0eOSfOgOresJ5pC5CgbpmC+a70apIPutJY48k646hNNkMoxxI4KRMyxRsAJVjCGgo4I58cc6Cj1Pg7ZnkjjIhbYwIB2KZI1k2A/bdwLuq0mOtp0zAyUgePJxZCrUB3chMcKtgkVIL5ZVPH9X6XeOyU2uy8cEjghhwfhhwR9/nRDzqhQS4Xc/wBWIYd/z7bJbgfqdWdVWLK96SKGhhqQldokI3EMnzRsINyrVIPkAA+oTxjf/lk/6zaox8zJxrCNJEXAJFFdwF0efi70HmXirBOEYiRVKMSPDKwVuPsQfOm023M/Istwxv4XduJbctgXRZmax8cckDWfLPIwBJZjSj5P0Uf/AC1Zm4jwsASORYKmwRyLB/UEaB4np2OhuM4JAPELkci/IH718eNTWfV5PgtX2vU0DnHc4sYcbHXIAoOrVtXySAwo2armxf1o14uDC06KJBP3CaVA0YDE8All4Xkn2g+K1NTQGYPScd4pJwJCkTkVYuRNwO6/gqjcj5O2v5qOg9P4ZngQyNteIudisd7Bpb5YqVACKv3o+LvU1NUAYcGK+JkhVLTxoGDEUNomUFxzwxVwu2uKPJvQ/VIe1iYsbVvcyT/7KOERBfiz2iePtepqagS3q3GyXjYOjsjDwykqR+451NTRVp6hMW392Tfz7t7XyNp5u+VG39ONcYl7lVTtLEC7IHJ+a5r9NTU1EbD15K8M0bQzBUZCB2C8YJDEklNq1+cKPJIQFjZOsc8hYkkkk8kk2T+p1NTRXN66vU1NA56MNuNmyXREccY/SSVd396oR+hOmGD6PeTIxccPfehSZyAB21Z2UgX+YqAP1N1qamhCePphuRZZI4TE219+8+6yCB20e6IOmuQMV4IIGzogITJyseQ27uNd7TGoBHi75/bU1NAj6pFCpqGYzLXLGMx0foAWJI+/GtT1TDzsjJzosfcYRKwkXcqrXdaRbBNmnsg81Z+upqaELPTTK2PnqEG/8MWEhPhVlhtQPiwTZ5J4Arm86W15qaBv6S6oMbNx8hvyJIpf59h4fj59pPGlwg3SduP3bm2pfBazS3fAJ41NTVHmPsV/4qMwFgqrhDY/tbW4/b99Hjq8Sn2YUA/2zLIf8ZAv/R1NTRDjoHUpZLKCOIiWFSIYYUJSRirU5XcGvbR3V50N6zmy4MmSB8mdl8gNM7e0+AfAP9w/QeNTU0GXOpqamgc9RnCnDcjcFhQkfXbI4I/wOr5jHlAhTJcMUj7m2+4bmc2L4JZyPJ4A+vE1NAsz4+xkMIyf4b+0tRPB4J+NHYPVQXV3WMCMFfDfkPwAL5Fmjx55OpqaA2L1GqAKrtQ+sd/ryJBxf2Gpqamg/9k="); */
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCSiV_bsTY7NpHYHu7aTWoCbigVy217B_nNg&s");
+   /* background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2u1HENbN2GoBeCgg4tNnGbXGGYNhCpa_I9g&s");  */
+   background-size: cover;
+    background-image:no-repeat;
+    background-position: center;  
+}
+input{
+   
+    margin: 10px; 
+    padding: 5px;  
+}
+button{
+    padding: 5px;
+    margin: 5px;
+    
+}
